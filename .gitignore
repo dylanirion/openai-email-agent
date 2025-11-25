@@ -1,0 +1,15 @@
+
+# sst
+.sst
+
+# python virtual environment
+.venv
+
+#next/open-next build output
+apps/web/.next
+apps/web/.open-next
+
+
+node_modules
+
+.env

@@ -1,0 +1,15 @@
+{
+  "name": "@openai-email-agent/core",
+  "version": "0.0.0",
+  "type": "module",
+  "exports": {
+    "./*": "./src/*.ts"
+  },
+  "dependencies": {
+    "@aws-sdk/client-dynamodb": "^3.777.0",
+    "@aws-sdk/lib-dynamodb": "^3.778.0",
+    "electrodb": "^3.4.1",
+    "sst": "3.12.3",
+    "uuid": "^11.1.0"
+  }
+}
